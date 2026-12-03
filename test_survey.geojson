@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CAD POINT",
+        "cad_type": "POINT",
+        "cad_layer": "SURVEY_POINT",
+        "source_file": "test_survey.dxf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.6,
+          35.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CAD POINT",
+        "cad_type": "POINT",
+        "cad_layer": "SURVEY_POINT",
+        "source_file": "test_survey.dxf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.605,
+          35.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CAD LINE",
+        "cad_type": "LINE",
+        "cad_layer": "SURVEY_LINE",
+        "source_file": "test_survey.dxf"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            128.6,
+            35.87
+          ],
+          [
+            128.605,
+            35.87
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "CAD LWPOLYLINE",
+        "cad_type": "LWPOLYLINE",
+        "cad_layer": "BOUNDARY",
+        "source_file": "test_survey.dxf"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              128.6,
+              35.868
+            ],
+            [
+              128.605,
+              35.868
+            ],
+            [
+              128.605,
+              35.872
+            ],
+            [
+              128.6,
+              35.872
+            ],
+            [
+              128.6,
+              35.868
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

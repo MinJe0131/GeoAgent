@@ -1,0 +1,39 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "테스트 맨홀 A",
+        "type": "맨홀"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [128.602, 35.872]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "테스트 맨홀 B",
+        "type": "맨홀"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [128.604, 35.874]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "테스트 시설물 C",
+        "type": "시설물"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [128.606, 35.876]
+      }
+    }
+  ]
+}

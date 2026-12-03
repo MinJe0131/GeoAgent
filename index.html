@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoAgent | GIS Workflow</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.11.0/ol.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="map" aria-label="GIS 지도"></div>
+  <div id="popup" class="popup"></div>
+
+  <section class="layer-panel" aria-label="지도 레이어 표시 설정">
+    <div class="layer-title"><span class="layer-title-icon">◈</span> 지도 레이어</div>
+    <label><input type="checkbox" id="toggleCadastral" checked> 지적경계</label>
+    <label><input type="checkbox" id="toggleMarker" checked> 측량점</label>
+    <label><input type="checkbox" id="toggleSmallRiver" checked> 소하천</label>
+  </section>
+
+  <aside class="agent-panel" aria-label="GeoAgent 작업 패널">
+    <header class="agent-header">
+      <div class="agent-brand"><span class="agent-logo">G</span><div>
+        <h1>GeoAgent</h1>
+        <p>GIS WORKFLOW ASSISTANT</p>
+      </div></div>
+      <span class="agent-mode">규칙 기반 Workflow</span>
+    </header>
+
+    <div class="agent-section-label"><span class="live-dot"></span> 공간정보 명령 채팅 <span class="tip">분석 · 검색 · 레이어 제어</span></div>
+    <div id="agentMessages" class="agent-messages" role="log" aria-live="polite">
+      <div class="agent-message bot">안녕하세요! GeoAgent입니다. 공간정보를 업로드하거나 레이어 제어·검색·분석 명령을 입력해 주세요.</div>
+    </div>
+
+    <!-- 기존 기능의 모든 ID 유지: 상세 메뉴를 열면 업로드/목록/내보내기 가능 -->
+    <details class="agent-manager" id="fileManager">
+      <summary><span class="manager-summary-title">▤ 파일 · 레이어 · 내보내기</span><span class="manager-summary-help">열기 / 닫기 <span class="manager-chevron">⌄</span></span></summary>
+      <div class="manager-content">
+        <div class="manager-label">공간정보 파일 업로드</div>
+        <div class="geojson-upload">
+          <label for="geojsonFile" class="visually-hidden">GeoJSON 파일 선택</label>
+          <input type="file" id="geojsonFile" accept=".geojson,.json">
+          <button id="uploadGeoJSON" type="button">지도에 표시하기</button>
+        </div>
+        <div class="uploaded-layer-panel">
+          <h3>업로드 레이어 목록</h3>
+          <div id="uploadedLayerList">아직 업로드된 파일이 없습니다.</div>
+        </div>
+        <div class="manager-label exports-label">분석 결과 내보내기</div>
+        <div class="export-grid">
+          <div class="agent-tools"><button id="downloadRiverCSV" type="button">검색 결과 CSV</button></div>
+          <div class="agent-tools"><button id="generateReport" type="button">조사보고서 PDF</button></div>
+          <div class="agent-tools full"><button id="exportMapPNG" type="button">GIS 지도 PNG 저장</button></div>
+        </div>
+      </div>
+    </details>
+
+    <div class="agent-input-area">
+      <label for="agentInput" class="visually-hidden">GeoAgent 명령어</label>
+      <input type="text" id="agentInput" autocomplete="off" placeholder="예: CAD 레이어 분석해줘">
+      <button id="agentSend" type="button">전송</button>
+    </div>
+    <div class="agent-footer">GeoAgent · SurveyEye GIS · 시연용 프로토타입</div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/ol@10.11.0/dist/ol.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

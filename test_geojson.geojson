@@ -1,0 +1,31 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "대구 테스트 측량점",
+        "type": "측량점"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [128.6, 35.87]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "테스트 측량선",
+        "type": "측량선"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [128.6, 35.87],
+          [128.605, 35.875]
+        ]
+      }
+    }
+  ]
+}
